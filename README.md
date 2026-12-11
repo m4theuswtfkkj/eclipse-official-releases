@@ -1,2 +1,2 @@
-# eclipse-oficial-releases
-Releases of Eclipse Oficial Bundle
+# eclipse-official-releases
+Releases of Eclipse Official Bundle
